@@ -2,9 +2,20 @@
 
 Made by [Lucie Oken](https://www.linkedin.com/in/lucieoken/) at [hijinx.studio](https://hijinx.studio).
 
-A standalone portfolio artifact for experimenting with interactive 3D models
-rendered as ASCII. Switch the model, color, background, or randomize the whole
-scene.
+**[Open the playground](https://ascii-3dforms-playground.vercel.app)**
+
+![A skull drawn in green text characters, turning slowly](docs/readme/spin.gif)
+
+A place to play with 3D objects drawn entirely in text characters. Pick a
+model, a color and a background, drag to turn it, or hit Randomize and see what
+comes up. The world is your oyster.
+
+![A dried rose drawn in violet text characters on black](docs/readme/rose.jpg)
+
+**One interesting thing about how it's made:** the objects are ordinary 3D
+models. A small program on the graphics card looks at each finished frame,
+divides it into a grid, and swaps every square for a character that matches how
+bright it is.
 
 ## Features
 
@@ -24,7 +35,7 @@ scene.
 - React Three Drei
 - Postprocessing
 
-## Local Development
+## Run it
 
 ```bash
 npm install
@@ -111,7 +122,7 @@ The implementation here has been adapted into a standalone portfolio playground
 with multiple models, theming, randomization, responsive layout, and a custom
 control surface.
 
-## Model Licenses
+## Model licenses
 
 The bundled GLB model assets are CC0 assets sourced from Sketchfab. See
 `MODEL_CREDITS.md` for the model list and source-link checklist.
